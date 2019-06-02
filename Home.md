@@ -1,1 +1,1 @@
-Welcome to the client_arc_activitysim wiki!
+This is an evaluation build of ActivitySim for the Atlanta region. The model is based on the core [ActivitySim](https://github.com/ActivitySim/activitysim) implementation using the ARC CT-RAMP implementation as the guide.
