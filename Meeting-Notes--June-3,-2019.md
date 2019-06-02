@@ -7,11 +7,11 @@ June 3, 2019
   - Conversion of Cube Matrices to OMX
     - Includes script and manifest file
   
-  - Implemented to models
-    - Initialize Land Use
+  - Implemented models
+    - [x] Initialize Land Use
        - Placeholder - unclear what's used here still.
        - This method initializes the accessibilities dataframe. May want to bring this up with ActivitySim team as the best practice
-    - Accessibilities
+    - [x] Accessibilities
        - Updated accessibilities.csv for ARC
        - accessibilities.yaml is the same for ARC as MTC
   
